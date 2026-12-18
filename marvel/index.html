@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What to watch before Avengers: Doomsday</title>
+<meta name="description" content="Sixteen Marvel titles in order, as an interactive map of storylines. Tap one for a spoiler-light summary.">
+<meta property="og:title" content="What to watch before Avengers: Doomsday">
+<meta property="og:description" content="Sixteen Marvel titles in order, as an interactive map of storylines.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--pop:light-dark(#ffd233,#2b0b16);--bg:light-dark(#ffffff,#170810);--ink:light-dark(#1c0d14,#fff3d1);--soft:light-dark(#5a4850,#d3b9ae);--line:light-dark(#e2d7c0,#4d2433);--red:#e0203a;--hot:light-dark(#b8102a,#ffd233);--slab:light-dark(#ffffff,#f6e7c8);--slab2:light-dark(#1c0d14,#9c7684)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Anton,"Arial Narrow",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6.4vw,76px)}h2{font-size:clamp(34px,4.6vw,52px)}h3{font-size:20px;line-height:1.25;margin:0}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(32px,5vw,68px) max(5vw,16px)}.band>*{max-width:1180px;margin-inline:auto}.pop{background:var(--pop)}
+button{font:700 16px/1.25 "DM Sans",sans-serif;color:inherit;background:none;border:2px solid var(--ink);border-radius:10px;min-height:44px;padding:8px 16px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--pop)}
+input[type=range]{width:100%;height:44px;accent-color:var(--red);margin:0}label{font-weight:700}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.note{color:var(--soft);font-size:14.5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+</style></head><body>
+<main id="watch">
+<style>
+.th{--c0:light-dark(#d01c36,#ff6b7f);--c1:light-dark(#0b7a53,#4fd09c);--c2:light-dark(#8a2bb5,#d58cf5);--c3:light-dark(#1b5fd1,#7fb0ff);--c4:light-dark(#b45700,#ffab52)}
+#lines{margin-top:22px}#lines i{display:inline-block;width:22px;height:8px;border-radius:4px;margin-right:9px;vertical-align:2px}
+.left{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:baseline;margin-top:22px}.left .big{font-size:56px}
+.map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.flow{--g:21px;list-style:none;margin:0;padding:0}.flow>li{position:relative;padding-left:calc(var(--g)*5 + 12px)}
+.ln{position:absolute;width:6px;margin-left:-3px;transition:opacity .2s}.dot{position:absolute;top:27px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--bg);border:5px solid;transition:opacity .2s}
+.tie{position:absolute;top:34px;height:4px;background:var(--ink);transition:opacity .2s}.dim{opacity:.13}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;min-height:72px}
+.row .go{border:0;text-align:left;border-radius:12px;padding:10px 14px;min-height:60px;font-weight:400;transition:opacity .2s}.row .go b{display:block;font-size:18px;line-height:1.25}.row .go span{font-size:14.5px;color:var(--soft)}
+.row .go[aria-expanded=true]{background:var(--ink);color:var(--bg)}.row .go[aria-expanded=true] span{color:inherit}
+@media(hover:hover){.row .go[aria-expanded=false]:hover{background:var(--pop);color:var(--ink)}}
+.seen{font-size:14.5px;padding:8px 12px;border-width:1.5px}.was .go b{text-decoration:line-through;text-decoration-thickness:2px}
+.card{background:var(--pop);border-radius:18px;padding:26px 24px;display:grid;gap:16px}.side{position:sticky;top:20px}.flow .card{margin:4px 0 18px}
+.card .big{font-size:34px}.card h4{margin:0 0 4px;font-size:16px;color:var(--hot)}.card .opts button{font-size:15px;padding:8px 12px;border-width:1.5px;text-align:left}
+.why3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px 48px;margin-top:24px}.why3 h3{margin-bottom:6px}
+@media(max-width:900px){.map{grid-template-columns:minmax(0,1fr)}.side{display:none}}
+@media(max-width:480px){.flow{--g:15px}.flow>li{padding-left:calc(var(--g)*5 + 4px)}.row .go{padding:10px}.flow .card{margin-left:calc(var(--g)*-1);padding:20px 18px}}
+</style>
+<section class="band pop th"><h1>What to watch before Avengers: Doomsday</h1>
+<p style="margin-top:12px">Sixteen titles, in order. Each colored line is a storyline. Tap a title to see what it's about and why it's here. No endings given away.</p>
+<div class="left" aria-live="polite"><span class="big" id="lh"></span><span id="lw"></span></div>
+<div style="max-width:420px;margin:14px 0 0"><label for="hrs">I can watch <span id="hv"></span> a week</label><input id="hrs" type="range" min="1" max="20" value="6"></div>
+<div class="opts" role="group" aria-label="Highlight a storyline" id="lines"></div></section>
+<section class="band th"><div class="map"><ol class="flow" id="flow"></ol><div class="side" id="side"></div></div></section>
+<section class="band pop"><h2>How the list was made</h2><p style="margin-top:12px">Gemini, Claude and ChatGPT each suggested what to watch. Their facts were checked against the pages they cited. Then two other AIs scored all 99 titles without knowing who suggested what.</p><div class="why3">
+<div><h3>The score picks the list</h3><p>A title needs 75 out of 100, with both judges agreeing. The score has no say in where it goes in the order.</p></div>
+<div><h3>Story links come first</h3><p>If one title needs another, the earlier one always goes first, and gets added even if it scored too low.</p></div>
+<div><h3>Release date settles the rest</h3><p>It isn't sorted by when the stories take place. Release order keeps reveals where the makers put them.</p></div></div>
+<p class="note" style="margin-top:24px">This is an experiment, and no person checked the scores. Links between titles come from the three AIs' answers. Claude wrote the summaries and grouped the storylines by hand. "About" marks a season length that is an estimate. An unofficial fan project, not connected to or endorsed by Marvel or Disney.</p></section>
+</main>
+
+<script>{
+const $=i=>document.getElementById(i);let hrs=6;
+const W=[{"k": "fa", "t": "Captain America: The First Avenger", "y": "2011", "m": 124, "e": false, "th": [0], "s": "In World War II, a small, stubborn young man named Steve Rogers volunteers for an experiment that turns him into a super soldier. He takes on Hydra, with Peggy Carter and his best friend Bucky Barnes beside him.", "w": "Steve, Peggy and Bucky all start here. Almost everything Steve does later goes back to what he wins and loses in this one.", "sc": 86, "j": [85, 86], "r": "must", "b": [], "a": ["av"]}, {"k": "av", "t": "The Avengers", "y": "2012", "m": 143, "e": false, "th": [0, 1], "s": "Loki arrives on Earth with an army behind him. Nick Fury pulls together Iron Man, Captain America, Thor, Hulk, Black Widow and Hawkeye, who can barely stand each other.", "w": "It forms the team, and Loki's own series branches off from these events.", "sc": 81, "j": [81, 80], "r": "must", "b": [["fa", "soft"]], "a": ["en", "iw", "l1"]}, {"k": "iw", "t": "Avengers: Infinity War", "y": "2018", "m": 149, "e": false, "th": [0, 2, 3], "s": "Thanos is collecting the six Infinity Stones, which would give him power over all life. The Avengers are split up and have to stop him on several fronts at once.", "w": "It scored 78, but the judges split on it, so the lower tier was used. It's here because Endgame makes no sense without it.", "sc": 78, "j": [88, 69], "r": "first", "b": [["av", "soft"]], "a": ["en", "wv"]}, {"k": "en", "t": "Avengers Endgame: Encore", "y": "2019, new cut 2026", "m": 186, "e": false, "th": [0, 3], "s": "The Avengers who are left get one last chance to undo what Thanos did. Encore is the 2026 cut, with a few minutes of new footage.", "w": "All three AIs called it a must-see. More of the later titles lean on this one than on any other. Watch the Encore cut, not the 2019 one.", "sc": 79, "j": [79, 80], "r": "must", "b": [["iw", "hard"], ["av", "soft"]], "a": ["qu", "wf", "bw", "l1", "nw", "wv"]}, {"k": "wv", "t": "WandaVision", "y": "2021", "m": 350, "e": true, "th": [2], "s": "Wanda Maximoff and Vision are newlyweds in a picture-perfect sitcom town. Each episode jumps to a new TV era, and something is clearly wrong.", "w": "It scored 67, which is below the cutoff. It's here because Multiverse of Madness and VisionQuest both continue its story.", "sc": 67, "j": [74, 60], "r": "first", "b": [["en", "soft"], ["iw", "soft"]], "a": ["mm", "vq"]}, {"k": "l1", "t": "Loki, season 1", "y": "2021", "m": 286, "e": true, "th": [1], "s": "A version of Loki escapes with the Tesseract and is caught by the Time Variance Authority, the office workers who police time. They want his help to catch someone dangerous.", "w": "It explains how the timelines work. The rest of the multiverse story is built on it, and all three AIs called it a must-see.", "sc": 81, "j": [79, 84], "r": "must", "b": [["en", "hard"], ["av", "soft"]], "a": ["qu", "dw", "l2"]}, {"k": "bw", "t": "Black Widow", "y": "2021", "m": 134, "e": false, "th": [4], "s": "On the run after Civil War, Natasha Romanoff is drawn back to the spy family she grew up in, and to the program that trained her.", "w": "You meet Yelena Belova and Red Guardian here, and Thunderbolts* is largely their story.", "sc": 82, "j": [85, 80], "r": "must", "b": [["en", "soft"]], "a": ["th"]}, {"k": "nw", "t": "Spider-Man: No Way Home", "y": "2021", "m": 148, "e": false, "th": [1, 3], "s": "The whole world knows Peter Parker is Spider-Man. He asks Doctor Strange to fix it with a spell, and visitors from other universes start turning up.", "w": "It scored 61, which is below the cutoff. It's here because Brand New Day picks up from its ending.", "sc": 61, "j": [55, 68], "r": "first", "b": [["en", "soft"]], "a": ["mm", "bd"]}, {"k": "mm", "t": "Doctor Strange in the Multiverse of Madness", "y": "2022", "m": 126, "e": false, "th": [1, 2], "s": "Strange protects America Chavez, a teenager who can travel between universes, from someone who wants that power.", "w": "It explains what happens when universes collide. The second judge gave it 89, the highest score of any must-see.", "sc": 82, "j": [75, 89], "r": "must", "b": [["nw", "soft"], ["wv", "hard"]], "a": ["vq"]}, {"k": "wf", "t": "Black Panther: Wakanda Forever", "y": "2022", "m": 161, "e": false, "th": [4], "s": "Wakanda is grieving its king when a hidden undersea nation, led by Namor, threatens war.", "w": "It sets up who leads Wakanda now, and introduces Namor and his people.", "sc": 83, "j": [81, 85], "r": "must", "b": [["en", "soft"]], "a": []}, {"k": "qu", "t": "Ant-Man and the Wasp: Quantumania", "y": "2023", "m": 124, "e": false, "th": [1], "s": "Scott Lang and his family are pulled into the Quantum Realm, a strange world beneath our own, and meet Kang, who badly wants to leave.", "w": "All three AIs only called it \"worth it\", but both judges scored it 80 or more. This is one the process moved up.", "sc": 82, "j": [85, 80], "r": "must", "b": [["en", "soft"], ["l1", "soft"]], "a": []}, {"k": "l2", "t": "Loki, season 2", "y": "2023", "m": 310, "e": true, "th": [1], "s": "Time itself is coming apart, and Loki keeps slipping through it. He and the Time Variance Authority race to hold everything together.", "w": "It finishes what season 1 starts and shows where the multiverse stands. All three AIs called it a must-see.", "sc": 83, "j": [79, 88], "r": "must", "b": [["l1", "hard"]], "a": ["dw"]}, {"k": "dw", "t": "Deadpool & Wolverine", "y": "2024", "m": 128, "e": false, "th": [1], "s": "Deadpool's world is dying, so he drags a very reluctant Wolverine into saving it. Loud, rude and not for kids.", "w": "It ties the old X-Men films to the main Marvel story, using the same time police as Loki.", "sc": 80, "j": [85, 75], "r": "must", "b": [["l1", "soft"], ["l2", "soft"]], "a": []}, {"k": "th", "t": "Thunderbolts*", "y": "2025", "m": 127, "e": false, "th": [4], "s": "Yelena, Bucky, Red Guardian, Ghost and John Walker are misfits who walk into a trap and have to work together to get out.", "w": "It builds the next team, so you'll want to know these people. All three AIs called it a must-see.", "sc": 80, "j": [82, 78], "r": "must", "b": [["bw", "hard"]], "a": ["bd"]}, {"k": "ff", "t": "The Fantastic Four: First Steps", "y": "2025", "m": 114, "e": false, "th": [4], "s": "In a retro-futuristic 1960s world, Marvel's first family is expecting a baby just as Galactus, a devourer of planets, comes calling.", "w": "A bonus pick. All three AIs called it a must-see, but it missed the cutoff by 2 points.", "sc": 73, "j": [69, 78], "r": "bonus", "b": [], "a": []}, {"k": "bd", "t": "Spider-Man: Brand New Day", "y": "2026", "m": 145, "e": false, "th": [3], "s": "Four years after No Way Home, Peter lives alone and protects New York full time, in a world that has forgotten him. Then something about him starts to change.", "w": "It carries Peter's story forward, and an extended cut came out in December. The fact-check found that the film reaches Netflix in the US on December 29, 2026.", "sc": 79, "j": [81, 76], "r": "must", "b": [["nw", "hard"], ["th", "soft"]], "a": []}, {"k": "vq", "t": "VisionQuest", "y": "2026", "m": 360, "e": true, "th": [2], "s": "The rebuilt white Vision is in hiding, working out who he is with help from the AIs inside his head, Ultron included. A bounty puts him on the run with a boy named Tommy.", "w": "It ends the trilogy that WandaVision began, by way of Agatha All Along. Both judges scored it above 80.", "sc": 83, "j": [81, 85], "r": "must", "b": [["mm", "soft"], ["wv", "hard"]], "a": []}];
+const L=['Avengers','Loki and the multiverse','Wanda and Vision','Spider-Man','The next heroes'];
+const at=k=>W.findIndex(x=>x.k===k);let cur=0,line=-1,seen=[];
+try{seen=JSON.parse(localStorage.getItem('marvel-seen')||'[]').filter(k=>at(k)>=0)}catch{}
+const len=x=>(x.e?'about ':'')+(x.m>=60?Math.floor(x.m/60)+'h ':'')+(x.m%60?x.m%60+'m':'');
+$('lines').innerHTML=['All storylines',...L].map((t,i)=>`<button data-l="${i-1}">${i?`<i style="background:var(--c${i-1})"></i>`:''}${t}</button>`).join('');
+let num=0;
+$('flow').innerHTML=W.map((x,i)=>{const X=l=>`calc(var(--g)*${l+.5})`;let h='';
+  L.forEach((_,l)=>{const on=W.map((w,j)=>w.th.includes(l)?j:-1).filter(j=>j>=0),a=on[0],z=on[on.length-1];
+    if(i<a||i>z||a===z)return;h+=`<span class="ln" data-l="${l}" style="left:${X(l)};background:var(--c${l});${i===a?'top:36px;bottom:0':i===z?'top:0;height:36px':'top:0;bottom:0'}"></span>`});
+  const lo=Math.min(...x.th),hi=Math.max(...x.th);if(hi>lo)h+=`<span class="tie" data-t="${x.th}" style="left:${X(lo)};width:calc(var(--g)*${hi-lo})"></span>`;
+  x.th.forEach(l=>h+=`<span class="dot" data-l="${l}" style="left:${X(l)};border-color:var(--c${l})"></span>`);
+  const tag=x.r==='bonus'?'Bonus, not counted':x.r==='first'?'Needed first':'Must-see';
+  return `<li data-i="${i}"><div aria-hidden="true">${h}</div><div class="row"><button class="go" data-i="${i}" aria-expanded="false"><b>${x.r==='bonus'?'+':++num+'.'} ${x.t}</b><span>${x.y} · ${len(x)} · ${tag}</span></button><button class="seen" data-k="${x.k}" aria-label="Seen ${x.t}">Seen</button></div></li>`}).join('');
+const card=document.createElement('div');card.className='card';card.setAttribute('aria-live','polite');
+const wide=matchMedia('(min-width:901px)');
+const jump=ks=>`<div class="opts">${ks.map(k=>`<button data-j="${at(k)}">${W[at(k)].t}</button>`).join('')}</div>`;
+function place(){(wide.matches?$('side'):cur<0?$('side'):$('flow').children[cur]).append(card)}
+function pick(i,go){cur=i;document.querySelectorAll('#flow .go').forEach((b,j)=>b.setAttribute('aria-expanded',j===i));
+  card.hidden=i<0;if(i<0){place();return}const x=W[i],hard=x.b.filter(b=>b[1]==='hard').map(b=>b[0]),soft=x.b.filter(b=>b[1]!=='hard').map(b=>b[0]);
+  card.innerHTML=`<div><span class="big">${x.t}</span><p style="margin-top:4px">${x.y} · ${len(x)}</p></div><div><h4>What it's about</h4><p>${x.s}</p></div><div><h4>Why it's on the list</h4><p>${x.w}</p></div>
+  <div><h4>Score: ${x.sc} out of 100</h4><p>The two judges gave it ${x.j[0]} and ${x.j[1]}. The cutoff is 75.</p></div>`
+  +(hard.length?`<div><h4>Watch first</h4>${jump(hard)}</div>`:'')+(soft.length?`<div><h4>Helps to have seen</h4>${jump(soft)}</div>`:'')+(x.a.length?`<div><h4>Leads to</h4>${jump(x.a)}</div>`:'');
+  place();if(go){const r=$('flow').children[i].getBoundingClientRect();if(r.top<0||r.top>innerHeight-160)scrollTo({top:r.top+scrollY-20,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});document.querySelectorAll('#flow .go')[i].focus({preventScroll:true})}}
+function glow(){document.querySelectorAll('#lines button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===line));
+  document.querySelectorAll('#flow [data-l]').forEach(e=>e.classList.toggle('dim',line>=0&&+e.dataset.l!==line));
+  document.querySelectorAll('#flow .tie').forEach(e=>e.classList.toggle('dim',line>=0));
+  document.querySelectorAll('#flow .go').forEach((b,i)=>b.style.opacity=line<0||W[i].th.includes(line)?1:.4)}
+function tally(){$('hv').textContent=hrs+(hrs===1?' hour':' hours');const m=W.filter(x=>x.r!=='bonus'&&!seen.includes(x.k)),h=m.reduce((a,x)=>a+x.m,0)/60,w=Math.ceil(h/hrs);
+  $('lh').textContent=h?Math.round(h)+' hours left':'All done';$('lw').textContent=h?`${m.length} of 16 titles. That's about ${w} week${w===1?'':'s'}. Mark what you've seen and it shrinks.`:'You\'re ready for the movie.';
+  document.querySelectorAll('#flow .seen').forEach(b=>{const on=seen.includes(b.dataset.k);b.setAttribute('aria-pressed',on);b.closest('li').classList.toggle('was',on)})}
+$('lines').addEventListener('click',e=>{const b=e.target.closest('button');if(b){line=+b.dataset.l;glow()}});
+$('watch').addEventListener('click',e=>{const g=e.target.closest('.go'),k=e.target.closest('.seen'),j=e.target.closest('[data-j]');
+  if(g)pick(+g.dataset.i===cur&&!wide.matches?-1:+g.dataset.i);else if(j)pick(+j.dataset.j,true);
+  else if(k){const v=k.dataset.k;seen=seen.includes(v)?seen.filter(x=>x!==v):[...seen,v];try{localStorage.setItem('marvel-seen',JSON.stringify(seen))}catch{}tally()}});
+wide.addEventListener('change',()=>pick(cur<0&&wide.matches?0:cur));
+$('hrs').addEventListener('input',e=>{hrs=+e.target.value;tally()});
+$('hrs').value=hrs;pick(wide.matches?0:-1);glow();tally();
+}</script>
+</body></html>
